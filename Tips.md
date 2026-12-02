@@ -2,3 +2,12 @@ It helps to skim the reading ahead of time (spend about 10-15 minutes on this; n
 try to get the main ideas of the lecture. You can review the details after class.
 After class, review your notes. Put a mark next to parts that are confusing.
 Ask your professor about those confusing parts, ideally before the next class.
+
+
+If you haven't been doing so, I would encourage you to have a textbook nearby as you work on your homework. After your professor goes over a section, do these things:
+
+Review your notes. As you review, ask yourself, "What is my professor trying to explain?" Hopefully your professor goes over some examples in class. Read the examples and ask, "Why did my professor do these steps? How do they help to get the right answer?" If there is *anything* that isn't 100% clear, put a question mark next to it, and consider asking your professor about it during office hours. You could also ask someone in tutoring.
+
+You should also refer to the textbook for similar problems. A lot of the time, if you are doing a homework problem that's from the book, there is a similar problem that the textbook does as an example. Make sure you read those and try to understand how they set up the problem. Talk through what the textbook did. Then see if you can apply something similar to your homework problem. The benefit is that with the example done in the book, you have something to work with. You can also ask if there's anything the textbook.
+
+Also, you should expect to spend around 2 to 3 hours for every hour in class. This includes doing homework and going to office hours. If you are spending much more time than that, let your professor know.
